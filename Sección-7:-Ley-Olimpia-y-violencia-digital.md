@@ -1,3 +1,5 @@
+
+<img width="912" height="1600" alt="Diseño sin título" src="https://github.com/user-attachments/assets/60867378-7dab-42be-9793-cff5433f2ce0" />
 # 💜 Sección 7. Actividad Especial: Ley Olimpia y Violencia Digital
 
 Esta sección está dedicada al análisis del marco legal e institucional que protege la intimidad sexual y la integridad emocional de las personas en el entorno digital en México, evaluando su origen, conceptos clave, un caso de análisis y una propuesta de concientización ciudadana.
