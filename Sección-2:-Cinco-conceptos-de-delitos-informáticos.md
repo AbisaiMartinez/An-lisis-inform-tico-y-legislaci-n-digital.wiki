@@ -24,7 +24,7 @@ En esta sección se detallan cinco de las amenazas más comunes en el entorno di
 *   **Ejemplo real:** El troyano bancario *Emotet*, el cual se distribuía mediante archivos adjuntos de Word maliciosos y permitía a atacantes remotos tomar el control total de los equipos infectados para espiar transacciones financieras.
 *   **Forma de prevención:** Contar con un software antivirus de confianza actualizado, mantener el sistema operativo al día con los últimos parches de seguridad y evitar la descarga de programas piratas o desde servidores no oficiales.
 
-![Malware](https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=500&q=80)
+![Malware](https://surfshark.com/wp-content/uploads/2025/07/malware-featured-image.svg)
 
 ---
 
@@ -36,7 +36,7 @@ En esta sección se detallan cinco de las amenazas más comunes en el entorno di
 *   **Ejemplo real:** El ataque global de *WannaCry*, que paralizó los sistemas informáticos del Servicio Nacional de Salud (NHS) en el Reino Unido, afectando computadoras de hospitales y ambulancias, exigiendo pagos en Bitcoin.
 *   **Forma de prevención:** Realizar respaldos periódicos y automatizados en discos duros externos aislados o en la nube (backups offline), e implementar segmentación de redes para evitar que el cifrado se extienda a todo el entorno informático.
 
-![Ransomware](https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=500&q=80)
+![Ransomware](https://blog.smartekh.com/hubfs/1-Jul-26-2022-08-54-11-15-PM.png)
 
 ---
 
@@ -48,7 +48,7 @@ En esta sección se detallan cinco de las amenazas más comunes en el entorno di
 *   **Ejemplo real:** La filtración masiva de datos de la empresa *Equifax*, donde ciberdelincuentes obtuvieron los números de seguridad social y licencias de conducir de millones de personas, utilizándolos posteriormente para abrir líneas de crédito fraudulentas.
 *   **Forma de prevención:** Monitorear de forma regular los estados de cuenta y reportes especiales de crédito, destruir documentos físicos con datos personales antes de tirarlos a la basura, y no compartir datos sensibles en redes sociales públicas.
 
-![Robo de Identidad](https://images.unsplash.com/photo-1557200134-90327ee9fafa?auto=format&fit=crop&w=500&q=80)
+![Robo de Identidad](https://cdn.le-vpn.com/es/wp-content/uploads/2022/01/What-is-Identity-Theft-and-How-to-Stop-it-1200x628-1.png)
 
 ---
 
@@ -60,7 +60,7 @@ En esta sección se detallan cinco de las amenazas más comunes en el entorno di
 *   **Ejemplo real:** Campañas coordinadas de linchamiento digital en plataformas como X (Twitter) o Instagram, donde grupos de usuarios crean perfiles dedicados exclusivamente a publicar comentarios de odio, memes denigrantes e insultos sistemáticos hacia un compañero de escuela o de trabajo.
 *   **Forma de prevención:** Configurar correctamente la privacidad de las redes sociales para restringir quién puede comentar o enviar mensajes, bloquear y reportar de inmediato cuentas hostigadoras ante las plataformas, y no engancharse ni responder a las provocaciones de los agresores.
 
-![Ciberacoso](https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=500&q=80)
+![Ciberacoso](https://siete-estrellas.com/wp-content/uploads/2021/05/cyberbullyng-1170x620-1.png)
 
 ---
 🛟 *Puedes regresar a la página principal haciendo clic en:* **[[Home]]**
