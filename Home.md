@@ -10,7 +10,7 @@
 
 ## 🖼️ Introducción al Proyecto
 
-![Concepto de Ciberseguridad](# 🔍 Sección 2. Cinco Conceptos de Delitos Informáticos
+![Concepto de Ciberseguridad](https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80)
 
 En la era de la transformación digital, la interconectividad ha facilitado el desarrollo social y económico, pero también ha abierto la puerta a vulnerabilidades complejas. Los **delitos informáticos** representan una de las mayores amenazas contemporáneas, evolucionando a la par de las nuevas tecnologías como la Inteligencia Artificial y los entornos en la nube. 
 
