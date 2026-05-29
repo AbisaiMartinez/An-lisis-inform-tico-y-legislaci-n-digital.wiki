@@ -1,5 +1,4 @@
 
-<img width="912" height="1600" alt="Diseño sin título" src="https://github.com/user-attachments/assets/60867378-7dab-42be-9793-cff5433f2ce0" />
 # 💜 Sección 7. Actividad Especial: Ley Olimpia y Violencia Digital
 
 Esta sección está dedicada al análisis del marco legal e institucional que protege la intimidad sexual y la integridad emocional de las personas en el entorno digital en México, evaluando su origen, conceptos clave, un caso de análisis y una propuesta de concientización ciudadana.
@@ -48,7 +47,7 @@ Como parte del compromiso con la seguridad ciudadana y la prevención del delito
 *   **Hashtags de campaña:** `#RespetaMiPrivacidad` | `#NoALaViolenciaDigital` | `#InternetSeguro`
 
 ### 🖼️ Cartel de Campaña
-![Campaña No a la Violencia Digital](https://images.unsplash.com/photo-1542435503-956c469947f6?auto=format&fit=crop&w=600&q=80)
+![Campaña No a la Violencia Digital]<img width="912" height="1600" alt="Diseño sin título" src="https://github.com/user-attachments/assets/60867378-7dab-42be-9793-cff5433f2ce0" />
 
 ---
 
