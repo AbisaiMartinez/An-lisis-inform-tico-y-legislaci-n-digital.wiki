@@ -1,6 +1,6 @@
 * [[Home]]
-* [[Sección 1: Concepto y características de delitos informáticos]]
-* [[Sección 2: Cinco conceptos de delito informático]]
+* [[Sección 1: Concepto y características de los delitos informáticos]]
+* [[Sección 2: Cinco conceptos de delitos informático]]
 * [[Sección 3: Clasificación de delitos informáticos]]
 * [[Sección 4: Mapa conceptual digital]]
 * [[Sección 5: Normatividad nacional]]
