@@ -12,7 +12,7 @@ En esta sección se detallan cinco de las amenazas más comunes en el entorno di
 *   **Ejemplo real:** El ataque masivo a usuarios de Netflix y servicios bancarios mediante correos que alertan sobre una "suspensión de la cuenta debido a un error de facturación", redirigiendo a los usuarios a un portal falso donde entregan sus tarjetas de crédito.
 *   **Forma de prevención:** Implementar la autenticación de doble factor (2FA), desconfiar de enlaces en correos alarmantes y verificar exhaustivamente que el dominio web empiece con `https://` y corresponda a la URL oficial.
 
-![Phishing](https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=500&q=80)
+![Phishing](https://www.lisot.com/wp-content/uploads/2021/06/que-es-phising.jpg)
 
 ---
 
