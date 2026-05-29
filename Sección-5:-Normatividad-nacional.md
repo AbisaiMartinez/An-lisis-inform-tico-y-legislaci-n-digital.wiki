@@ -1,4 +1,4 @@
-# 🇲🇽 Sección 5. Normatividad Nacional (México)
+# Sección 5. Normatividad Nacional (México)
 
 El Estado mexicano ha desarrollado e integrado diversas herramientas legales e institucionales para hacer frente a las conductas ilícitas en el ciberespacio. A continuación, se analiza de manera detallada el marco jurídico vigente, qué aspectos protege, qué conductas sanciona y cómo se aplican en la realidad.
 
