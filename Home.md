@@ -1,10 +1,10 @@
 # 🏛️ Portal de Evidencias: Delitos informáticos Informático y Legislación Digital
 
 ## Datos Institucionales
-* **Institución:** [Instituto Tecnológico Superior de Zacapoaxtla]
-* **Materia:** [Taller de legislación Informática]
+* **Institución:** Instituto Tecnológico Superior de Zacapoaxtla
+* **Materia:** Taller de legislación Informática
 * **Título de la Práctica:** Delitos informáticos y legislación digital
-* **Alumno:** [Oliver Abisai Polo Martínez]
+* **Alumno:** Oliver Abisai Polo Martínez
 
 ---
 
