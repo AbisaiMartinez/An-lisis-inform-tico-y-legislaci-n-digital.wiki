@@ -19,7 +19,7 @@ A continuación, se presenta de manera organizada la información de las princip
 
 ---
 
-## 🗺️ Organizador Gráfico del Flujo de un Ciberdelito
+## 🗺️ Flujo de un Ciberdelito
 
 Para complementar la clasificación, el siguiente esquema gráfico ilustra cómo se interconectan los medios tecnológicos con los diferentes objetivos de los atacantes según la clasificación analizada arriba:
 
