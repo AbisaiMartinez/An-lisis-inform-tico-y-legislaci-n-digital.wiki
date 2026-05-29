@@ -32,6 +32,3 @@ graph TD
     C --> C1[Víctima Humana: Daño moral o pérdida económica]
     D --> D1[Víctima Institucional: Pérdida de datos o paro operativo]
 
----
-
-🛟 Puedes regresar a la página principal haciendo clic en: [[Home]]
