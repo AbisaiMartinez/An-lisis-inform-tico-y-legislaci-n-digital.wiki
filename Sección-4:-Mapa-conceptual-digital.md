@@ -6,7 +6,7 @@ En esta sección se integra de forma visual la estructura general de la investig
 
 ## 🗺️ Visualización del Mapa Conceptual
 
-> ⚠️ **Nota para el Evaluador:** El siguiente organizador gráfico fue desarrollado de manera digital utilizando herramientas especializadas de diagramación para garantizar un diseño visual atractivo y una lectura clara de las jerarquías conceptuales.
+<img width="1920" height="1080" alt="Mapa conceptual Delitos Informáticos" src="https://github.com/user-attachments/assets/8480a1ba-d7a8-4319-b400-d0ca8c815955" />
 
 <!-- REEMPLAZA LA URL DE ABAJO CON LA IMAGEN DE TU PROPIO MAPA CONCEPTUAL -->
 ![Mapa Conceptual Digital de Delitos Informáticos](https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1000&q=80)
