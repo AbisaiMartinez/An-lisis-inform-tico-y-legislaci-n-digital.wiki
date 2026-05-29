@@ -57,3 +57,10 @@ Como parte del compromiso con la seguridad ciudadana y la prevención del delito
 
 ---
 🛟 *Puedes regresar a la página principal haciendo clic en:* **[[Home]]**
+<img width="912" height="1600" alt="Diseño sin título" src="https://github.com/user-attachments/assets/ae2d8314-6392-4788-95ed-2667e8945192" />
+<img width="912" height="1600" alt="Diseño sin título" src="https://github.com/user-attachments/assets/ae2d8314-6392-4788-95ed-2667e8945192" />
+<img width="912" height="1600" alt="Diseño sin título" src="https://github.com/user-attachments/assets/cd6e43c6-fd85-4896-92b7-3dee27e39128" />
+<img width="912" height="1600" alt="Diseño sin título" src="https://
+<img width="1920" height="1080" alt="Mapa conceptual Delitos Informáticos" src="https://github.com/user-attachments/assets/89da5f8a-ed54-4616-a9c4-0015ee71f651" />
+<img width="1920" height="1080" alt="Mapa conceptual Delitos Informáticos" src="https://github.com/user-attachments/assets/89da5f8a-ed54-4616-a9c4-0015ee71f651" />
+github.com/user-attachments/assets/cd6e43c6-fd85-4896-92b7-3dee27e39128" />
