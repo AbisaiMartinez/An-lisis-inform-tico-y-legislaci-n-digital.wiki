@@ -4,7 +4,7 @@ Dado que el ciberespacio carece de fronteras geográficas, las leyes locales de 
 
 ---
 
-## 🇪🇺 1. El Convenio de Budapest (Convenio sobre la Ciberdelincuencia)
+## 1. El Convenio de Budapest (Convenio sobre la Ciberdelincuencia)
 
 Adoptado en 2001 bajo el auspicio del Consejo de Europa, es el **primer tratado internacional** diseñado específicamente para hacer frente a los delitos informáticos y armónizar las leyes nacionales.
 
@@ -31,7 +31,7 @@ La Interpol actúa como el puente operativo que conecta a las policías de todo 
 
 ---
 
-## 🇺🇳 3. Organización de las Naciones Unidas (ONU)
+## 3. Organización de las Naciones Unidas (ONU)
 
 La ONU aborda la ciberseguridad desde una perspectiva diplomática, de derechos humanos y de paz internacional, buscando establecer normas de comportamiento responsable para los Estados en el ciberespacio.
 
